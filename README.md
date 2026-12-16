@@ -221,6 +221,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 ### Assistive Technology
 
 - [ASD-AuDHD-PAI-Skills](https://github.com/emory/ASD-AuDHD-PAI-Skills) - New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task.
+- [accessibility-audit](https://github.com/Suhas2703/accessibility-audit-skill) - Audits web UI code for WCAG 2.2 AA issues (static scan, contrast checker, axe-core runtime scan) and fixes them.
 
 ### App Automation via Composio
 
